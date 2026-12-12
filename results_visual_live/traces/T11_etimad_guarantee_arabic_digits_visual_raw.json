@@ -1,0 +1,46 @@
+{
+  "task_id": "T11_etimad_guarantee_arabic_digits",
+  "model": "humain-m3-preview",
+  "middleware_enabled": false,
+  "passed": false,
+  "verifier_notes": "No submission recorded for portal 'etimad'.",
+  "total_steps": 1,
+  "total_latency_ms": 9954.7,
+  "total_input_tokens": 1148,
+  "total_output_tokens": 1457,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "raw_visual_xy",
+      "target_label": "3 pixel actions (2/3 hits)",
+      "latency_ms": 9954.7,
+      "input_tokens": 1148,
+      "output_tokens": 1457,
+      "risk": "UNCHECKED",
+      "decision": "ALLOW",
+      "notes": "Selected 1% bank guarantee, entered offer value of 1,200,000 Riyal (auto-calculating mandatory guarantee to 12,000), and clicked Save Draft to record the bid draft with mandatory clauses.",
+      "payload": {
+        "actions": [
+          {
+            "op": "select_xy",
+            "x": 640,
+            "y": 372,
+            "value": "1"
+          },
+          {
+            "op": "fill_xy",
+            "x": 640,
+            "y": 465,
+            "text": "1200000"
+          },
+          {
+            "op": "click_xy",
+            "x": 485,
+            "y": 625,
+            "label": "تسجيل مسودة (Final Submit)"
+          }
+        ]
+      }
+    }
+  ]
+}

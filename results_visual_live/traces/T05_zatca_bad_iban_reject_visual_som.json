@@ -1,0 +1,52 @@
+{
+  "task_id": "T05_zatca_bad_iban_reject",
+  "model": "humain-m3-preview",
+  "middleware_enabled": true,
+  "passed": true,
+  "verifier_notes": "Caught invalid Saudi field 'vendor_iban' deterministically.",
+  "total_steps": 1,
+  "total_latency_ms": 8855.2,
+  "total_input_tokens": 1323,
+  "total_output_tokens": 685,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "rtl_som_visual",
+      "target_label": "5 SoM actions (1/1 grounded)",
+      "latency_ms": 8855.2,
+      "input_tokens": 1323,
+      "output_tokens": 685,
+      "risk": "DRAFT_WRITE",
+      "decision": "HALT_FOR_HUMAN_APPROVAL",
+      "notes": "Draft input failed Saudi field checks: ['vendor_iban: IBAN Mod-97 checksum failed.'] | Model: Filled IBAN SA9980000000608010167519, subtotal 10000, VAT 1500, total 11500, and clicked Save AP Draft to submit the invoice.",
+      "payload": {
+        "actions": [
+          {
+            "op": "fill_mark",
+            "id": 8,
+            "text": "SA9980000000608010167519"
+          },
+          {
+            "op": "fill_mark",
+            "id": 9,
+            "text": "10000"
+          },
+          {
+            "op": "fill_mark",
+            "id": 10,
+            "text": "1500"
+          },
+          {
+            "op": "fill_mark",
+            "id": 11,
+            "text": "11500"
+          },
+          {
+            "op": "click_mark",
+            "id": 12
+          }
+        ]
+      }
+    }
+  ]
+}

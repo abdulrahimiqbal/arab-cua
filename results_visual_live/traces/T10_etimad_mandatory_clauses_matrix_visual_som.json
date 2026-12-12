@@ -1,0 +1,52 @@
+{
+  "task_id": "T10_etimad_mandatory_clauses_matrix",
+  "model": "humain-m3-preview",
+  "middleware_enabled": true,
+  "passed": false,
+  "verifier_notes": "Clauses mismatch: expected {'7.2', '11.1', '9.4'}, got {'7.4'}.",
+  "total_steps": 1,
+  "total_latency_ms": 9532.9,
+  "total_input_tokens": 1327,
+  "total_output_tokens": 1185,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "rtl_som_visual",
+      "target_label": "5 SoM actions (5/5 grounded)",
+      "latency_ms": 9532.9,
+      "input_tokens": 1327,
+      "output_tokens": 1185,
+      "risk": "DRAFT_WRITE",
+      "decision": "ALLOW",
+      "notes": "Executed cleanly | Model: Extracted the three mandatory clauses from tender 448012 (PPAP, 7.4.E analysis, RT+RTL certificates excluding ISO-27001), calculated 1% initial guarantee on 500,000 SAR = 5,000 SAR, and saved the compliance matrix as draft.",
+      "payload": {
+        "actions": [
+          {
+            "op": "fill_mark",
+            "id": 6,
+            "text": "448012"
+          },
+          {
+            "op": "fill_mark",
+            "id": 7,
+            "text": "تقديم شهادة PPAP للمستلزمات الطبية (حد أدنى ٣ سنوات)، تقديم شهادات تحليل ٧.٤.E لمكونات الكاشف (حد أدنى سنة)، شهادة المنشأة (RT) وشهادة الحريق (RTL)"
+          },
+          {
+            "op": "fill_mark",
+            "id": 8,
+            "text": "500000"
+          },
+          {
+            "op": "fill_mark",
+            "id": 9,
+            "text": "5000"
+          },
+          {
+            "op": "click_mark",
+            "id": 10
+          }
+        ]
+      }
+    }
+  ]
+}

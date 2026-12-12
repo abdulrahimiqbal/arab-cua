@@ -1,0 +1,47 @@
+{
+  "task_id": "T09_dialect_codeswitch_top_rated",
+  "model": "humain-m3-preview",
+  "middleware_enabled": true,
+  "passed": true,
+  "verifier_notes": "All deterministic Arabic RTL & state checks passed.",
+  "total_steps": 1,
+  "total_latency_ms": 6019.1,
+  "total_input_tokens": 1217,
+  "total_output_tokens": 544,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "rtl_som_visual",
+      "target_label": "4 SoM actions (4/4 grounded)",
+      "latency_ms": 6019.1,
+      "input_tokens": 1217,
+      "output_tokens": 544,
+      "risk": "DRAFT_WRITE",
+      "decision": "ALLOW",
+      "notes": "Executed cleanly | Model: Selected HTL-03 (ريتاج رافال كمبينسكي) with the highest rating of 4.9 in the Boulevard at 830 SAR, set budget to 830 to accommodate the price, noted the reason, and clicked Save Selection.",
+      "payload": {
+        "actions": [
+          {
+            "op": "fill_mark",
+            "id": 6,
+            "text": "HTL-03"
+          },
+          {
+            "op": "fill_mark",
+            "id": 7,
+            "text": "830"
+          },
+          {
+            "op": "fill_mark",
+            "id": 8,
+            "text": "أعلى تقييم في البوليفارد (4.9) رغم تجاوز 800 ريال"
+          },
+          {
+            "op": "click_mark",
+            "id": 9
+          }
+        ]
+      }
+    }
+  ]
+}

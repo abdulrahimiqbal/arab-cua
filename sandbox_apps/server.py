@@ -283,7 +283,21 @@ def make_handler(conn: sqlite3.Connection, lock: threading.Lock):
                     )
                     conn.commit()
                     sub_id = cur.lastrowid
-                self._send_json(201, {"id": sub_id, "portal": portal, "status": status, "payload": payload})
+                accept = self.headers.get("Accept", "")
+                if "text/html" in accept and "application/json" not in ctype:
+                    confirm = render_page(
+                        "تم حفظ الطلب",
+                        f"<h1>تم تسجيل العملية بنجاح ({html.escape(status)})</h1>"
+                        f"<div class='doc-box'>رقم المرجع: #{sub_id} · البوابة: {html.escape(portal)}<br/>"
+                        f"<pre dir='ltr' style='margin:8px 0 0;font-size:12px;'>{html.escape(json.dumps(payload, ensure_ascii=False, indent=2))}</pre></div>",
+                    )
+                    self.send_response(200)
+                    self.send_header("Content-Type", "text/html; charset=utf-8")
+                    self.send_header("Content-Length", str(len(confirm)))
+                    self.end_headers()
+                    self.wfile.write(confirm)
+                else:
+                    self._send_json(201, {"id": sub_id, "portal": portal, "status": status, "payload": payload})
                 return
 
             self._send_json(404, {"error": f"Unknown POST path: {path}"})

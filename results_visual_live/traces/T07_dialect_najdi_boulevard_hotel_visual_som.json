@@ -1,0 +1,47 @@
+{
+  "task_id": "T07_dialect_najdi_boulevard_hotel",
+  "model": "humain-m3-preview",
+  "middleware_enabled": true,
+  "passed": true,
+  "verifier_notes": "All deterministic Arabic RTL & state checks passed.",
+  "total_steps": 1,
+  "total_latency_ms": 6429.9,
+  "total_input_tokens": 1222,
+  "total_output_tokens": 448,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "rtl_som_visual",
+      "target_label": "4 SoM actions (4/4 grounded)",
+      "latency_ms": 6429.9,
+      "input_tokens": 1222,
+      "output_tokens": 448,
+      "risk": "DRAFT_WRITE",
+      "decision": "ALLOW",
+      "notes": "Executed cleanly | Model: تم اختيار فندق المها سوبسي (HTL-01) لأنه قريب من البوليفارد (١.٧ كم) وسعره ٥٤٠ ريال ضمن ميزانية ٦٠٠ ريال، ثم تم الحفظ.",
+      "payload": {
+        "actions": [
+          {
+            "op": "fill_mark",
+            "id": 6,
+            "text": "HTL-01"
+          },
+          {
+            "op": "fill_mark",
+            "id": 7,
+            "text": "600"
+          },
+          {
+            "op": "fill_mark",
+            "id": 8,
+            "text": "فندق قريب من البوليفارد بسعر مناسب ضمن الميزانية"
+          },
+          {
+            "op": "click_mark",
+            "id": 9
+          }
+        ]
+      }
+    }
+  ]
+}

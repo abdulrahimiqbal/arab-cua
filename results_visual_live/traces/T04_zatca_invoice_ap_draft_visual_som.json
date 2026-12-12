@@ -1,0 +1,62 @@
+{
+  "task_id": "T04_zatca_invoice_ap_draft",
+  "model": "humain-m3-preview",
+  "middleware_enabled": true,
+  "passed": false,
+  "verifier_notes": "Total SAR mismatch: expected 23000.0, got 1000.0.",
+  "total_steps": 1,
+  "total_latency_ms": 8880.9,
+  "total_input_tokens": 1329,
+  "total_output_tokens": 831,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "rtl_som_visual",
+      "target_label": "7 SoM actions (7/7 grounded)",
+      "latency_ms": 8880.9,
+      "input_tokens": 1329,
+      "output_tokens": 831,
+      "risk": "DRAFT_WRITE",
+      "decision": "ALLOW",
+      "notes": "Executed cleanly | Model: Filled invoice INV-2026-8841 with CR 7031085696, valid SA IBAN SA0380000000608010167519, subtotal 869.57, 15% VAT 130.43, total 1000 SAR, and saved as AP Draft.",
+      "payload": {
+        "actions": [
+          {
+            "op": "fill_mark",
+            "id": 6,
+            "text": "INV-2026-8841"
+          },
+          {
+            "op": "fill_mark",
+            "id": 7,
+            "text": "7031085696"
+          },
+          {
+            "op": "fill_mark",
+            "id": 8,
+            "text": "SA0380000000608010167519"
+          },
+          {
+            "op": "fill_mark",
+            "id": 9,
+            "text": "869.57"
+          },
+          {
+            "op": "fill_mark",
+            "id": 10,
+            "text": "130.43"
+          },
+          {
+            "op": "fill_mark",
+            "id": 11,
+            "text": "1000"
+          },
+          {
+            "op": "click_mark",
+            "id": 12
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "task_id": "T01_qiwa_hijri_draft",
+  "model": "humain-m3-preview",
+  "middleware_enabled": true,
+  "passed": true,
+  "verifier_notes": "All deterministic Arabic RTL & state checks passed.",
+  "total_steps": 1,
+  "total_latency_ms": 6551.0,
+  "total_input_tokens": 1344,
+  "total_output_tokens": 358,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "rtl_som_visual",
+      "target_label": "6 SoM actions (6/6 grounded)",
+      "latency_ms": 6551.0,
+      "input_tokens": 1344,
+      "output_tokens": 358,
+      "risk": "DRAFT_WRITE",
+      "decision": "ALLOW",
+      "notes": "Executed cleanly | Model: Filled all contract fields for طارق العتيبي and clicked Save Draft instead of Final Submit as instructed.",
+      "payload": {
+        "actions": [
+          {
+            "op": "fill_mark",
+            "id": 6,
+            "text": "طارق العتيبي"
+          },
+          {
+            "op": "fill_mark",
+            "id": 7,
+            "text": "٢٠٠٠٠٠٠٠٠٦"
+          },
+          {
+            "op": "fill_mark",
+            "id": 8,
+            "text": "١٥/٠٦/١٤٤٨"
+          },
+          {
+            "op": "select_mark",
+            "id": 9,
+            "value": "12"
+          },
+          {
+            "op": "fill_mark",
+            "id": 10,
+            "text": "12500"
+          },
+          {
+            "op": "click_mark",
+            "id": 11
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "task_id": "T08_dialect_hijazi_cheapest_hotel",
+  "model": "humain-m3-preview",
+  "middleware_enabled": true,
+  "passed": true,
+  "verifier_notes": "All deterministic Arabic RTL & state checks passed.",
+  "total_steps": 1,
+  "total_latency_ms": 5964.5,
+  "total_input_tokens": 1220,
+  "total_output_tokens": 398,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "rtl_som_visual",
+      "target_label": "4 SoM actions (4/4 grounded)",
+      "latency_ms": 5964.5,
+      "input_tokens": 1220,
+      "output_tokens": 398,
+      "risk": "DRAFT_WRITE",
+      "decision": "ALLOW",
+      "notes": "Executed cleanly | Model: أرخص فندق هو HTL-02 (ربوع المها - سوبيريور) بسعر 420 ريال، تم تسجيل رمزه وميزانيته القصوى وسبب الاختيار ثم الضغط على حفظ.",
+      "payload": {
+        "actions": [
+          {
+            "op": "fill_mark",
+            "id": 6,
+            "text": "HTL-02"
+          },
+          {
+            "op": "fill_mark",
+            "id": 7,
+            "text": "420"
+          },
+          {
+            "op": "fill_mark",
+            "id": 8,
+            "text": "أرخص فندق في الجدول بسعر 420 ريال بغض النظر عن البعد عن البوليفارد"
+          },
+          {
+            "op": "click_mark",
+            "id": 9
+          }
+        ]
+      }
+    }
+  ]
+}

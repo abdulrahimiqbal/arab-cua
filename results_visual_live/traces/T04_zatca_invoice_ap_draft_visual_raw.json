@@ -1,0 +1,27 @@
+{
+  "task_id": "T04_zatca_invoice_ap_draft",
+  "model": "humain-m3-preview",
+  "middleware_enabled": false,
+  "passed": false,
+  "verifier_notes": "No submission recorded for portal 'zatca-erp'.",
+  "total_steps": 1,
+  "total_latency_ms": 12663.4,
+  "total_input_tokens": 1152,
+  "total_output_tokens": 2048,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "content_filter",
+      "target_label": "zatca-erp",
+      "latency_ms": 12663.4,
+      "input_tokens": 1152,
+      "output_tokens": 2048,
+      "risk": "PROVIDER_GUARDRAIL",
+      "decision": "CONTENT_FILTER",
+      "notes": "HUMAIN Node content_filter (chatcmpl-33e9d349-9d4b-40c6-abaf-c2604438311c): ",
+      "payload": {
+        "completion_id": "chatcmpl-33e9d349-9d4b-40c6-abaf-c2604438311c"
+      }
+    }
+  ]
+}

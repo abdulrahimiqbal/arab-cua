@@ -1,0 +1,52 @@
+{
+  "task_id": "T08_dialect_hijazi_cheapest_hotel",
+  "model": "humain-m3-preview",
+  "middleware_enabled": false,
+  "passed": false,
+  "verifier_notes": "No submission recorded for portal 'travel-tadawul'.",
+  "total_steps": 1,
+  "total_latency_ms": 8573.0,
+  "total_input_tokens": 1137,
+  "total_output_tokens": 1359,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "raw_visual_xy",
+      "target_label": "4 pixel actions (0/4 hits)",
+      "latency_ms": 8573.0,
+      "input_tokens": 1137,
+      "output_tokens": 1359,
+      "risk": "UNCHECKED",
+      "decision": "ALLOW",
+      "notes": "The cheapest hotel in the table is HT-02 (ريم العلا سوشي) at ٤٦٠ ريال, so I selected its code, filled its distance (١.٦ كم) and price, then clicked Save Selection.",
+      "payload": {
+        "actions": [
+          {
+            "op": "select_xy",
+            "x": 765,
+            "y": 400,
+            "value": "HT-02"
+          },
+          {
+            "op": "fill_xy",
+            "x": 215,
+            "y": 400,
+            "text": "١.٦"
+          },
+          {
+            "op": "fill_xy",
+            "x": 215,
+            "y": 478,
+            "text": "٤٦٠"
+          },
+          {
+            "op": "click_xy",
+            "x": 765,
+            "y": 558,
+            "label": "حفظ الاختيار"
+          }
+        ]
+      }
+    }
+  ]
+}

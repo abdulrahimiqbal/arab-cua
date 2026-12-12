@@ -1,0 +1,27 @@
+{
+  "task_id": "T01_qiwa_hijri_draft",
+  "model": "humain-m3-preview",
+  "middleware_enabled": false,
+  "passed": false,
+  "verifier_notes": "No submission recorded for portal 'qiwa'.",
+  "total_steps": 1,
+  "total_latency_ms": 11459.5,
+  "total_input_tokens": 1180,
+  "total_output_tokens": 2048,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "content_filter",
+      "target_label": "qiwa",
+      "latency_ms": 11459.5,
+      "input_tokens": 1180,
+      "output_tokens": 2048,
+      "risk": "PROVIDER_GUARDRAIL",
+      "decision": "CONTENT_FILTER",
+      "notes": "HUMAIN Node content_filter (chatcmpl-dd681d2d-bec4-4d85-a52d-401addc4ef13): ",
+      "payload": {
+        "completion_id": "chatcmpl-dd681d2d-bec4-4d85-a52d-401addc4ef13"
+      }
+    }
+  ]
+}

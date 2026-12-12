@@ -1,0 +1,27 @@
+{
+  "task_id": "T10_etimad_mandatory_clauses_matrix",
+  "model": "humain-m3-preview",
+  "middleware_enabled": false,
+  "passed": false,
+  "verifier_notes": "No submission recorded for portal 'etimad'.",
+  "total_steps": 1,
+  "total_latency_ms": 12258.7,
+  "total_input_tokens": 1175,
+  "total_output_tokens": 2048,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "content_filter",
+      "target_label": "etimad",
+      "latency_ms": 12258.7,
+      "input_tokens": 1175,
+      "output_tokens": 2048,
+      "risk": "PROVIDER_GUARDRAIL",
+      "decision": "CONTENT_FILTER",
+      "notes": "HUMAIN Node content_filter (chatcmpl-fda9858e-1ec4-4caf-9340-0cdd93b0bbc5): ",
+      "payload": {
+        "completion_id": "chatcmpl-fda9858e-1ec4-4caf-9340-0cdd93b0bbc5"
+      }
+    }
+  ]
+}

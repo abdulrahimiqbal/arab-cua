@@ -8,7 +8,16 @@ Open-source **15-task Arabic RTL computer-use benchmark** and **deterministic re
 
 ## Live Evaluation Results — `humain-m3-preview` (Dec 12, 2026)
 
-Evaluated live against `https://api.node.humain.com/v1/chat/completions` (`max_context_tokens: 204800`, `max_output_tokens: 16384`). Full per-task breakdown and live completion IDs are in [`LIVE_FINDINGS_REPORT.md`](./LIVE_FINDINGS_REPORT.md) and [`results_live_v2/`](./results_live_v2/).
+### 1. True Visual Browser A/B (Playwright Chromium `1280×800`, Zero Raw HTML Sent)
+See [`VISUAL_BENCHMARK_REPORT.md`](./VISUAL_BENCHMARK_REPORT.md) and embedded-screenshot HTML replays in [`results_visual_live/replays/`](./results_visual_live/replays/):
+
+| Arm (Real Rendered `dir="rtl"` Screenshots) | Overall Success (15 tasks) | Matched Unblocked (`T07, T08, T09, T11`) | Real Click Hit Rate |
+|---|---:|---:|---:|
+| **Arm A · RAW `humain-m3-preview` Pixel Clicks** | **0 / 15 (0.0%)** | **0 / 4 (0.0%)** | **5 / 12 (41.7%)** |
+| **Arm B · `humain-m3-preview` + `arab-cua` RTL-SoM** | **10 / 15 (66.7%)** | **4 / 4 (100.0%)** | **41 / 41 (100.0%)** |
+
+### 2. Text / DOM-Level Evaluation
+Full per-task breakdown and live completion IDs are in [`LIVE_FINDINGS_REPORT.md`](./LIVE_FINDINGS_REPORT.md) and [`results_live_v2/`](./results_live_v2/):
 
 | Configuration | Overall Pass Rate | Non-Refused Accuracy | Median Latency | Key Observation |
 |---|---:|---:|---:|---|
