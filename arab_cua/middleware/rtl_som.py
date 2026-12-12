@@ -93,6 +93,26 @@ RTL_SOM_INJECT_JS = r"""
 }
 """
 
+# Extracts visible non-input document/table Arabic text to eliminate 13px screenshot OCR hallucinations
+RTL_DOC_EXTRACT_JS = r"""
+() => {
+  const blocks = [];
+  const seen = new Set();
+  const candidates = document.querySelectorAll('h1, h2, h3, table, .doc-box, article, pre');
+  for (const el of candidates) {
+    const style = window.getComputedStyle(el);
+    if (style.display === 'none' || style.visibility === 'hidden') continue;
+    if (el.closest('nav') || el.closest('form')) continue;
+    const text = (el.innerText || '').replace(/\s+/g, ' ').trim();
+    if (text && !seen.has(text)) {
+      seen.add(text);
+      blocks.push(text);
+    }
+  }
+  return blocks.join('\n').slice(0, 2000);
+}
+"""
+
 
 @dataclass(frozen=True)
 class ElementMark:
@@ -153,3 +173,11 @@ class RTLGrounder:
         for m in self.marks:
             lines.append(f"[{m.id}] | {m.dir} | {m.role} | {m.name or '-'} | {m.label or '-'}")
         return "\n".join(lines)
+
+    def format_hybrid_context(self, doc_text: str) -> str:
+        """Combine RTL Set-of-Mark table with exact extracted visible document/table text."""
+        parts = [f"Annotated RTL Elements:\n{self.format_prompt_table()}"]
+        cleaned = (doc_text or "").strip()
+        if cleaned:
+            parts.append(f"Extracted Visible Page Text (exact UTF-8, avoids small-font Arabic OCR errors):\n{cleaned}")
+        return "\n\n".join(parts)

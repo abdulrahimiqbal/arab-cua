@@ -39,6 +39,7 @@ from playwright.sync_api import Page, sync_playwright
 from arab_cua.middleware import (
     ApprovalGate,
     RTLGrounder,
+    RTL_DOC_EXTRACT_JS,
     RTL_SOM_INJECT_JS,
     StepTrace,
     TraceRecorder,
@@ -295,6 +296,7 @@ def _run_som_visual_task(
 
     for turn in range(1, max_turns + 1):
         raw_marks = page.evaluate(RTL_SOM_INJECT_JS)
+        doc_text = page.evaluate(RTL_DOC_EXTRACT_JS)
         grounder = RTLGrounder.from_raw_list(raw_marks)
         annotated_shot = page.screenshot(type="png")
         visible_text = page.evaluate("() => document.body.innerText || ''")
@@ -332,7 +334,7 @@ def _run_som_visual_task(
                 system_prompt=SOM_VISUAL_SYSTEM_PROMPT,
                 user_text=(
                     f"User instruction ({task['dialect']}): {task['prompt']}\n\n"
-                    f"Annotated RTL Elements:\n{grounder.format_prompt_table()}"
+                    f"{grounder.format_hybrid_context(doc_text)}"
                 ),
                 screenshot_png=annotated_shot,
             )

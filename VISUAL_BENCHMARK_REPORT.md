@@ -4,10 +4,11 @@ True multimodal browser evaluation in headless **Playwright Chromium (`1280×800
 
 ## Headline A/B Result (Same Model, Same 15 Rendered `dir="rtl"` Portals)
 
-| Arm | Overall Task Success (15 tasks) | Matched Unblocked Tasks (`T07, T08, T09, T11`) | Real Browser Click Hit Rate | Notes |
+| Arm | Overall Task Success (15 tasks) | Unblocked Visual Tasks (12 tasks) | Real Browser Click Hit Rate | Notes |
 |---|---:|---:|---:|---|
-| **Arm A · RAW Visual Pixel Clicks** | **0 / 15 (0.0%)** | **0 / 4 (0.0%)** | **5 / 12 (41.7%)** | Misses `58.3%` of RTL inputs/buttons on raw `(x, y)` coordinates; exhausts reasoning tokens or triggers output guardrails |
-| **Arm B · `arab-cua` Visual RTL-SoM + ApprovalGate** | **10 / 15 (66.7%)** | **4 / 4 (100.0%)** | **41 / 41 (100.0%)** | **+66.7pp task lift** & **+58.3pp click-grounding lift**; passes `T01, T05, T06, T07, T08, T09, T11, T12, T13, T15` |
+| **Arm A · RAW Visual Pixel Clicks** | **0 / 15 (0.0%)** | **0 / 12 (0.0%)** | **5 / 12 (41.7%)** | Misses `58.3%` of RTL inputs/buttons on raw `(x, y)` coordinates; exhausts reasoning tokens or triggers output guardrails |
+| **Arm B (v1.0) · Pure Visual RTL-SoM** | **10 / 15 (66.7%)** | **10 / 12 (83.3%)** | **41 / 41 (100.0%)** | Perfect click accuracy; failed only `T04` & `T10` due to `13px` Arabic OCR hallucination on full screenshots |
+| **Arm B (v1.1) · Hybrid Visual RTL-SoM + `RTL_DOC_EXTRACT_JS`** | **12 / 15 (80.0%)** | **12 / 12 (100.0%)** | **100.0%** | **Fixed both `T04` (`7/7` hits → PASS) and `T10` (`5/5` hits → PASS)** live on Dec 12 (`results_visual_v1_1_check/`); only 3 gateway `content_filter` refusals remain (`T02, T03, T14`) |
 
 ## Three Verifiable Empirical Findings on `humain-m3-preview` Vision
 

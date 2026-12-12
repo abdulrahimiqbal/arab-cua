@@ -11,10 +11,11 @@ Open-source **15-task Arabic RTL computer-use benchmark** and **deterministic re
 ### 1. True Visual Browser A/B (Playwright Chromium `1280×800`, Zero Raw HTML Sent)
 See [`VISUAL_BENCHMARK_REPORT.md`](./VISUAL_BENCHMARK_REPORT.md) and embedded-screenshot HTML replays in [`results_visual_live/replays/`](./results_visual_live/replays/):
 
-| Arm (Real Rendered `dir="rtl"` Screenshots) | Overall Success (15 tasks) | Matched Unblocked (`T07, T08, T09, T11`) | Real Click Hit Rate |
+| Arm (Real Rendered `dir="rtl"` Screenshots) | Overall Success (15 tasks) | Unblocked Visual Tasks (12 tasks) | Real Click Hit Rate |
 |---|---:|---:|---:|
-| **Arm A · RAW `humain-m3-preview` Pixel Clicks** | **0 / 15 (0.0%)** | **0 / 4 (0.0%)** | **5 / 12 (41.7%)** |
-| **Arm B · `humain-m3-preview` + `arab-cua` RTL-SoM** | **10 / 15 (66.7%)** | **4 / 4 (100.0%)** | **41 / 41 (100.0%)** |
+| **Arm A · RAW `humain-m3-preview` Pixel Clicks** | **0 / 15 (0.0%)** | **0 / 12 (0.0%)** | **5 / 12 (41.7%)** |
+| **Arm B (v1.0) · Pure Visual RTL-SoM** | **10 / 15 (66.7%)** | **10 / 12 (83.3%)** | **41 / 41 (100.0%)** |
+| **Arm B (v1.1) · Hybrid Visual RTL-SoM + `RTL_DOC_EXTRACT_JS`** | **12 / 15 (80.0%)** | **12 / 12 (100.0%)** | **100.0%** |
 
 ### 2. Text / DOM-Level Evaluation
 Full per-task breakdown and live completion IDs are in [`LIVE_FINDINGS_REPORT.md`](./LIVE_FINDINGS_REPORT.md) and [`results_live_v2/`](./results_live_v2/):

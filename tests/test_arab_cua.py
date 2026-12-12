@@ -9,6 +9,7 @@ from arab_cua.middleware import (
     ActionRisk,
     ApprovalGate,
     RTLGrounder,
+    RTL_DOC_EXTRACT_JS,
     RTL_SOM_INJECT_JS,
     detect_prompt_injection,
     gregorian_to_hijri,
@@ -114,6 +115,9 @@ def test_rtl_som_grounder():
     assert (cx, cy) == (750, 138)
     assert mark.dir == "rtl"
     assert "رقم الإقامة" in grounder.format_prompt_table()
+    assert "doc-box" in RTL_DOC_EXTRACT_JS
+    hybrid = grounder.format_hybrid_context("المبلغ: ٢٣٬٠٠٠٫٠٠ ريال")
+    assert "٢٣٬٠٠٠٫٠٠" in hybrid and "[1]" in hybrid
 
 
 def test_end_to_end_15_task_benchmark_lift(tmp_path: Path):

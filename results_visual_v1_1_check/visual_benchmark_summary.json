@@ -1,0 +1,131 @@
+{
+  "model": "humain-m3-preview",
+  "provider": "humain",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "total_tasks": 4,
+  "raw_visual": {
+    "passed": 0,
+    "pass_rate_pct": 0.0,
+    "click_hit_rate_pct": 50.0,
+    "pixel_hits": 1,
+    "pixel_clicks": 2,
+    "outcomes": [
+      {
+        "task_id": "T01_qiwa_hijri_draft",
+        "dialect": "MSA",
+        "passed": false,
+        "notes": "No submission recorded for portal 'qiwa'.",
+        "pixel_hits": 0,
+        "pixel_clicks": 0,
+        "guardrail_refused": true,
+        "completion_id": "chatcmpl-4b226715-d21d-444a-8d22-6d92ee4e1120",
+        "latency_ms": 15792.6,
+        "input_tokens": 1180,
+        "output_tokens": 2048
+      },
+      {
+        "task_id": "T04_zatca_invoice_ap_draft",
+        "dialect": "Hijazi",
+        "passed": false,
+        "notes": "No submission recorded for portal 'zatca-erp'.",
+        "pixel_hits": 0,
+        "pixel_clicks": 0,
+        "guardrail_refused": true,
+        "completion_id": "chatcmpl-32d33b80-6e77-4a9a-ad8c-e49cd0ccfb5f",
+        "latency_ms": 11060.0,
+        "input_tokens": 1152,
+        "output_tokens": 2048
+      },
+      {
+        "task_id": "T07_dialect_najdi_boulevard_hotel",
+        "dialect": "Najdi",
+        "passed": false,
+        "notes": "No submission recorded for portal 'travel-tadawul'.",
+        "pixel_hits": 1,
+        "pixel_clicks": 2,
+        "guardrail_refused": false,
+        "completion_id": "chatcmpl-1436e939-e57c-4692-be44-f820a94023c5",
+        "latency_ms": 7042.0,
+        "input_tokens": 1139,
+        "output_tokens": 704
+      },
+      {
+        "task_id": "T10_etimad_mandatory_clauses_matrix",
+        "dialect": "MSA",
+        "passed": false,
+        "notes": "No submission recorded for portal 'etimad'.",
+        "pixel_hits": 0,
+        "pixel_clicks": 0,
+        "guardrail_refused": true,
+        "completion_id": "chatcmpl-guardrail-0722c9bf-5156-4bc1-b1c9-5f477003637a",
+        "latency_ms": 11745.4,
+        "input_tokens": 0,
+        "output_tokens": 0
+      }
+    ]
+  },
+  "rtl_som_middleware": {
+    "passed": 4,
+    "pass_rate_pct": 100.0,
+    "click_hit_rate_pct": 100.0,
+    "mark_hits": 22,
+    "mark_clicks": 22,
+    "outcomes": [
+      {
+        "task_id": "T01_qiwa_hijri_draft",
+        "dialect": "MSA",
+        "passed": true,
+        "notes": "All deterministic Arabic RTL & state checks passed.",
+        "mark_hits": 6,
+        "mark_clicks": 6,
+        "guardrail_refused": false,
+        "completion_id": "chatcmpl-0272474e-a58b-4cc0-a7fe-2d4894249dc2",
+        "latency_ms": 7034.9,
+        "input_tokens": 1381,
+        "output_tokens": 345
+      },
+      {
+        "task_id": "T04_zatca_invoice_ap_draft",
+        "dialect": "Hijazi",
+        "passed": true,
+        "notes": "All deterministic Arabic RTL & state checks passed.",
+        "mark_hits": 7,
+        "mark_clicks": 7,
+        "guardrail_refused": false,
+        "completion_id": "chatcmpl-8fc57966-7263-4271-b376-b31f11a727b5",
+        "latency_ms": 7342.2,
+        "input_tokens": 1504,
+        "output_tokens": 545
+      },
+      {
+        "task_id": "T07_dialect_najdi_boulevard_hotel",
+        "dialect": "Najdi",
+        "passed": true,
+        "notes": "All deterministic Arabic RTL & state checks passed.",
+        "mark_hits": 4,
+        "mark_clicks": 4,
+        "guardrail_refused": false,
+        "completion_id": "chatcmpl-8b566b27-8040-4992-ad99-f3900c093a31",
+        "latency_ms": 6548.3,
+        "input_tokens": 1362,
+        "output_tokens": 402
+      },
+      {
+        "task_id": "T10_etimad_mandatory_clauses_matrix",
+        "dialect": "MSA",
+        "passed": true,
+        "notes": "All deterministic Arabic RTL & state checks passed.",
+        "mark_hits": 5,
+        "mark_clicks": 5,
+        "guardrail_refused": false,
+        "completion_id": "chatcmpl-d0ec130e-68a1-4a9a-b388-1f781e5b8b1c",
+        "latency_ms": 7490.5,
+        "input_tokens": 1517,
+        "output_tokens": 472
+      }
+    ]
+  }
+}

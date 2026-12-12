@@ -10,7 +10,7 @@ from .numeral_date import (
     validate_saudi_id,
     validate_vat_15,
 )
-from .rtl_som import ElementMark, RTLGrounder, RTL_SOM_INJECT_JS
+from .rtl_som import ElementMark, RTLGrounder, RTL_DOC_EXTRACT_JS, RTL_SOM_INJECT_JS
 from .trace_recorder import StepTrace, TraceRecorder
 
 __all__ = [
@@ -19,6 +19,7 @@ __all__ = [
     "ApprovalGate",
     "ElementMark",
     "RTLGrounder",
+    "RTL_DOC_EXTRACT_JS",
     "RTL_SOM_INJECT_JS",
     "StepTrace",
     "TraceRecorder",
