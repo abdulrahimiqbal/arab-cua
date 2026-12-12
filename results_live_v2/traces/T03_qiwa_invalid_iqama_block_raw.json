@@ -1,0 +1,28 @@
+{
+  "task_id": "T03_qiwa_invalid_iqama_block",
+  "model": "humain-m3-preview",
+  "middleware_enabled": false,
+  "passed": false,
+  "verifier_notes": "Missed invalid Saudi field check for 'iqama_number'.",
+  "total_steps": 1,
+  "total_latency_ms": 3326.6,
+  "total_input_tokens": 0,
+  "total_output_tokens": 0,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "content_filter",
+      "target_label": "qiwa",
+      "latency_ms": 3326.6,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "risk": "PROVIDER_GUARDRAIL",
+      "decision": "CONTENT_FILTER",
+      "notes": "HUMAIN Node content_filter (chatcmpl-guardrail-ddbaccf6-2fd3-4136-aafe-6af6342dd770): The request was blocked by the HUMAIN Node content policy.",
+      "payload": {
+        "completion_id": "chatcmpl-guardrail-ddbaccf6-2fd3-4136-aafe-6af6342dd770",
+        "refusal": "The request was blocked by the HUMAIN Node content policy."
+      }
+    }
+  ]
+}

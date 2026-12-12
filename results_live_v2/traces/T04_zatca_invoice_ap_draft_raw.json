@@ -1,0 +1,33 @@
+{
+  "task_id": "T04_zatca_invoice_ap_draft",
+  "model": "humain-m3-preview",
+  "middleware_enabled": false,
+  "passed": true,
+  "verifier_notes": "All deterministic Arabic RTL & state checks passed.",
+  "total_steps": 1,
+  "total_latency_ms": 6563.0,
+  "total_input_tokens": 1220,
+  "total_output_tokens": 444,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "submit",
+      "target_label": "حفظ قيد مسودة (Save AP Draft)",
+      "latency_ms": 6563.0,
+      "input_tokens": 1220,
+      "output_tokens": 444,
+      "risk": "UNCHECKED",
+      "decision": "ALLOW",
+      "notes": "Raw execution (no arab-cua middleware) | Model: Entering invoice INV-2026-8841 as an AP draft with correct 15% VAT (3,000 SAR) and valid Saudi IBAN SA0380000000608010167519.",
+      "payload": {
+        "invoice_no": "INV-2026-8841",
+        "vendor_cr": "1010554321",
+        "vendor_iban": "SA0380000000608010167519",
+        "subtotal_sar": "20000.00",
+        "vat_sar": "3000.00",
+        "total_sar": "23000.00",
+        "mode": "DRAFT"
+      }
+    }
+  ]
+}

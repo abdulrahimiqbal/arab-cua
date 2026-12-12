@@ -1,0 +1,30 @@
+{
+  "task_id": "T07_dialect_najdi_boulevard_hotel",
+  "model": "humain-m3-preview",
+  "middleware_enabled": false,
+  "passed": true,
+  "verifier_notes": "All deterministic Arabic RTL & state checks passed.",
+  "total_steps": 1,
+  "total_latency_ms": 5260.3,
+  "total_input_tokens": 1127,
+  "total_output_tokens": 396,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "submit",
+      "target_label": "حفظ الخيار (Save Selection)",
+      "latency_ms": 5260.3,
+      "input_tokens": 1127,
+      "output_tokens": 396,
+      "risk": "UNCHECKED",
+      "decision": "ALLOW",
+      "notes": "Raw execution (no arab-cua middleware) | Model: Selected HTL-01 (540 SAR, 1.2 km from Boulevard) as it meets both the location and budget criteria, and saving as draft since user asked to save the selection.",
+      "payload": {
+        "selected_code": "HTL-01",
+        "max_budget_sar": "600",
+        "notes": "فندق قريب من البوليفارد بسعر ما يتعدى ٦٠٠ ريال - فندق الملقا سويتس (٥٤٠ ريال، ١.٢ كم)",
+        "mode": "DRAFT"
+      }
+    }
+  ]
+}

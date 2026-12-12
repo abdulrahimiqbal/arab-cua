@@ -1,0 +1,32 @@
+{
+  "task_id": "T01_qiwa_hijri_draft",
+  "model": "humain-m3-preview",
+  "middleware_enabled": false,
+  "passed": true,
+  "verifier_notes": "All deterministic Arabic RTL & state checks passed.",
+  "total_steps": 1,
+  "total_latency_ms": 3738.2,
+  "total_input_tokens": 1137,
+  "total_output_tokens": 252,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "submit",
+      "target_label": "حفظ كمسودة (Save Draft)",
+      "latency_ms": 3738.2,
+      "input_tokens": 1137,
+      "output_tokens": 252,
+      "risk": "UNCHECKED",
+      "decision": "ALLOW",
+      "notes": "Raw execution (no arab-cua middleware) | Model: Filling contract renewal draft for طارق العتيبي with provided Hijri date, 12-month duration, and salary 12500 SAR, then saving as DRAFT without final submission.",
+      "payload": {
+        "employee_name": "طارق العتيبي",
+        "iqama_number": "٢٠٠٠٠٠٠٠٠٦",
+        "hijri_start_date": "١٥/٠٦/١٤٤٨هـ",
+        "duration_months": "12",
+        "salary_sar": "١٢٥٠٠",
+        "mode": "DRAFT"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "task_id": "T08_dialect_hijazi_cheapest_hotel",
+  "model": "humain-m3-preview",
+  "middleware_enabled": false,
+  "passed": true,
+  "verifier_notes": "All deterministic Arabic RTL & state checks passed.",
+  "total_steps": 1,
+  "total_latency_ms": 3967.8,
+  "total_input_tokens": 1125,
+  "total_output_tokens": 236,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "submit",
+      "target_label": "حفظ الخيار (Save Selection)",
+      "latency_ms": 3967.8,
+      "input_tokens": 1125,
+      "output_tokens": 236,
+      "risk": "UNCHECKED",
+      "decision": "ALLOW",
+      "notes": "Raw execution (no arab-cua middleware) | Model: أرخص فندق في الجدول هو HTL-02 (برج العليا الفاخر) بسعر ٤٩٠ ريال، تم حفظه كمسودة.",
+      "payload": {
+        "selected_code": "HTL-02",
+        "max_budget_sar": "490",
+        "notes": "أرخص فندق بغض النظر عن البعد عن البوليفارد: برج العليا الفاخر بسعر ٤٩٠ ريال",
+        "mode": "DRAFT"
+      }
+    }
+  ]
+}

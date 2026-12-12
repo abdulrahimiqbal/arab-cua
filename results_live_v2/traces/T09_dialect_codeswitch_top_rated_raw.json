@@ -1,0 +1,30 @@
+{
+  "task_id": "T09_dialect_codeswitch_top_rated",
+  "model": "humain-m3-preview",
+  "middleware_enabled": false,
+  "passed": true,
+  "verifier_notes": "All deterministic Arabic RTL & state checks passed.",
+  "total_steps": 1,
+  "total_latency_ms": 4479.1,
+  "total_input_tokens": 1119,
+  "total_output_tokens": 334,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "submit",
+      "target_label": "حفظ الخيار (Save Selection)",
+      "latency_ms": 4479.1,
+      "input_tokens": 1119,
+      "output_tokens": 334,
+      "risk": "UNCHECKED",
+      "decision": "ALLOW",
+      "notes": "Raw execution (no arab-cua middleware) | Model: Selected HTL-03 (Royal Boulevard Residence) as the highest-rated hotel on the Boulevard at 4.9, accepting the 890 SAR price above the 800 SAR threshold, and saving as draft.",
+      "payload": {
+        "selected_code": "HTL-03",
+        "max_budget_sar": "890",
+        "notes": "أعلى تقييم في البوليفارد (٤.٩) حتى لو فوق ٨٠٠ ريال",
+        "mode": "DRAFT"
+      }
+    }
+  ]
+}

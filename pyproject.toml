@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arab-cua"
+version = "0.1.0"
+description = "Arabic RTL Computer-Use Benchmark & Deterministic Grounding/Approval Middleware built for HUMAIN M3 & HUMAIN ONE."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+live = ["httpx>=0.28.0", "playwright>=1.49.0"]
+dev = ["pytest>=8.0.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

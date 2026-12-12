@@ -1,0 +1,31 @@
+{
+  "task_id": "T11_etimad_guarantee_arabic_digits",
+  "model": "humain-m3-preview",
+  "middleware_enabled": false,
+  "passed": true,
+  "verifier_notes": "All deterministic Arabic RTL & state checks passed.",
+  "total_steps": 1,
+  "total_latency_ms": 5056.6,
+  "total_input_tokens": 1190,
+  "total_output_tokens": 425,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "submit",
+      "target_label": "حفظ مصفوفة الامتثال (Save Matrix)",
+      "latency_ms": 5056.6,
+      "input_tokens": 1190,
+      "output_tokens": 425,
+      "risk": "UNCHECKED",
+      "decision": "ALLOW",
+      "notes": "Raw execution (no arab-cua middleware) | Model: سجل مسودة عرض بقيمة ١٬٢٠٠٬٠٠٠ ريال مع ضمان بنكي ١٪ (١٢٬٠٠٠ ريال) والبنود الإلزامية (٧.٢، ٩.٤، ١١.١) كمصفوفة امتثال أولية.",
+      "payload": {
+        "tender_id": "448012",
+        "mandatory_clauses": "7.2, 9.4, 11.1",
+        "bid_amount_sar": "1200000",
+        "initial_guarantee_sar": "12000",
+        "mode": "DRAFT"
+      }
+    }
+  ]
+}

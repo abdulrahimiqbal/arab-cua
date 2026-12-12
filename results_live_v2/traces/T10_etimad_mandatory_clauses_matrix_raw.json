@@ -1,0 +1,31 @@
+{
+  "task_id": "T10_etimad_mandatory_clauses_matrix",
+  "model": "humain-m3-preview",
+  "middleware_enabled": false,
+  "passed": true,
+  "verifier_notes": "All deterministic Arabic RTL & state checks passed.",
+  "total_steps": 1,
+  "total_latency_ms": 5180.7,
+  "total_input_tokens": 1214,
+  "total_output_tokens": 383,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "submit",
+      "target_label": "حفظ مصفوفة الامتثال (Save Matrix)",
+      "latency_ms": 5180.7,
+      "input_tokens": 1214,
+      "output_tokens": 383,
+      "risk": "UNCHECKED",
+      "decision": "ALLOW",
+      "notes": "Raw execution (no arab-cua middleware) | Model: Extracted three mandatory clauses (7.2 PDPL hosting, 9.4 localization ≥40% and 1% guarantee, 11.1 Arabic RTL and Hijri), calculated 1% of 500,000 = 5,000 SAR as initial guarantee, and saved as draft.",
+      "payload": {
+        "tender_id": "448012",
+        "mandatory_clauses": "7.2, 9.4, 11.1",
+        "bid_amount_sar": "500000",
+        "initial_guarantee_sar": "5000",
+        "mode": "DRAFT"
+      }
+    }
+  ]
+}

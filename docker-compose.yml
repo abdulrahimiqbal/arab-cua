@@ -1,0 +1,7 @@
+services:
+  rtl-sandbox:
+    build: .
+    ports:
+      - "8787:8787"
+    environment:
+      - PYTHONUNBUFFERED=1
