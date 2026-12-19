@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "arab-cua: Arabic RTL Computer-Use Benchmark & Deterministic Approval Middleware"
+message: "If you use this benchmark or middleware, please cite this repository."
+type: software
+authors:
+  - family-names: Iqbal
+    given-names: Rahim
+    website: "https://rahimiqbal.com"
+repository-code: "https://github.com/abdulrahimiqbal/arab-cua"
+license: MIT
+keywords:
+  - computer-use
+  - arabic-nlp
+  - ai-agents
+  - benchmark
+  - ai-safety
